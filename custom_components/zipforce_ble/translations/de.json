@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ZIPFORCE BLE einrichten",
+        "description": "Der Motor muss eingeschaltet und über einen Home-Assistant-Bluetooth-Adapter oder ESPHome-BLE-Proxy erreichbar sein.",
+        "data": {
+          "name": "Name",
+          "address": "Bluetooth-Adresse",
+          "pin": "PIN"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Dieses ZIPFORCE-Gerät ist bereits eingerichtet"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Akku"
+      },
+      "odometer": {
+        "name": "Gesamtkilometer"
+      },
+      "trip_distance": {
+        "name": "Letzte Strecke"
+      },
+      "speed": {
+        "name": "Geschwindigkeit"
+      },
+      "cadence": {
+        "name": "Kadenz"
+      },
+      "support_level": {
+        "name": "Unterstützungsstufe"
+      }
+    },
+    "button": {
+      "read_now": {
+        "name": "Jetzt auslesen"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "domain": "zipforce_ble",
+  "name": "ZIPFORCE BLE",
+  "bluetooth": [
+    {
+      "local_name": "ZIPFORCE_*"
+    }
+  ],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "documentation": "https://github.com/ulbricht-inr/zipforce_homeassistant",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

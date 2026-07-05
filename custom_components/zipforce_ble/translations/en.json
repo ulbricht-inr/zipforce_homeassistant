@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up ZIPFORCE BLE",
+        "description": "The motor must be powered on and reachable through a Home Assistant Bluetooth adapter or ESPHome Bluetooth proxy.",
+        "data": {
+          "name": "Name",
+          "address": "Bluetooth address",
+          "pin": "PIN"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This ZIPFORCE device is already configured"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery": {
+        "name": "Battery"
+      },
+      "odometer": {
+        "name": "Odometer"
+      },
+      "trip_distance": {
+        "name": "Trip distance"
+      },
+      "speed": {
+        "name": "Speed"
+      },
+      "cadence": {
+        "name": "Cadence"
+      },
+      "support_level": {
+        "name": "Support level"
+      }
+    },
+    "button": {
+      "read_now": {
+        "name": "Read now"
+      }
+    }
+  }
+}
