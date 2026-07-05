@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import asyncio
-from collections.abc import Callable
 from datetime import timedelta
 import logging
 
@@ -60,10 +59,10 @@ class ZipforceCoordinator(DataUpdateCoordinator[dict[str, float | int | str]]):
         try:
             await self._ensure_connected()
             await self._poll_device()
-            return dict(self.data or {})
         except Exception as err:
+            _LOGGER.debug("ZIPFORCE poll failed; keeping last known values: %s", err)
             self._client = None
-            raise UpdateFailed(str(err)) from err
+        return dict(self.data or {})
 
     async def _ensure_connected(self) -> None:
         if self._client is not None and self._client.is_connected:

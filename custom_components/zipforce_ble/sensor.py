@@ -100,3 +100,7 @@ class ZipforceSensor(CoordinatorEntity[ZipforceCoordinator], SensorEntity):
     @property
     def native_value(self):
         return self.coordinator.data.get(self.entity_description.value_key) if self.coordinator.data else None
+
+    @property
+    def available(self) -> bool:
+        return self.native_value is not None

@@ -41,3 +41,7 @@ class ZipforceReadNowButton(CoordinatorEntity[ZipforceCoordinator], ButtonEntity
 
     async def async_press(self) -> None:
         await self.coordinator.async_force_poll()
+
+    @property
+    def available(self) -> bool:
+        return True
